@@ -1,117 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sai Vittal Hospet | Portfolio Blog</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Primary Navigation">
+            <a href="#home" class="brand">SVH<span>.</span></a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#goals">Goals</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<!-- PROJECTS -->
-<section id="projects">
-    <div class="container">
-
-        <div class="section-heading reveal">
-            <h2>My <span>Projects</span></h2>
-            <p>
-                My learning journey through programming,
-                collaboration, and problem-solving.
-            </p>
-        </div>
-
-        <div class="projects-grid">
-
-            <!-- PROJECT 1: HELLO WORLD -->
-            <article class="project-card reveal">
-
-                <div class="project-icon">💻</div>
-
-                <div class="project-number">01 / LEARNING ACTIVITY</div>
-
-                <h3>Hello World Repository</h3>
-
-                <p>
-                    An introductory programming activity focused on
-                    writing an initial program and understanding
-                    Git and GitHub. It helped establish the basics
-                    of repository creation and version control.
+    <main>
+        <!-- HOME / HERO -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <div class="hero-badge">B.Tech CSE · 3rd Semester · REVA University</div>
+                <h1>Hi, I'm <span>Sai Vittal Hospet</span>.</h1>
+                <p class="hero-subtitle">Computer Science &amp; Engineering Student · SRN: R25EF235</p>
+                <p class="hero-description">
+                    I'm a 3rd-semester B.Tech Computer Science and Engineering student at REVA University, Bengaluru,
+                    building a strong foundation in programming, version control, and algorithmic problem-solving.
+                    This portfolio blog documents my learning journey across Portfolio Building (B25CS0311).
                 </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">Explore My Projects ↗</a>
+                    <a href="#about" class="btn btn-secondary">About Me</a>
+                </div>
+            </div>
+        </section>
 
-                <div class="project-tags">
-                    <span class="tag">Programming</span>
-                    <span class="tag">Git</span>
-                    <span class="tag">GitHub</span>
+        <!-- ABOUT -->
+        <section id="about" class="section-alt">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>About <span>Me</span></h2>
+                    <p>Academic background and my journey into software development.</p>
                 </div>
 
-                <div class="project-footer">
-                    <span class="project-status">
-                        Learning Activity
-                    </span>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <h3>Who I Am</h3>
+                        <p>
+                            I am a third-semester Computer Science and Engineering (Section E) student at
+                            REVA University, Bengaluru, interested in programming, problem-solving, and learning
+                            practical software development workflows. Through my coursework and hands-on lab activities,
+                            I have been developing my skills in C, Python, HTML, CSS, JavaScript, Git, and GitHub.
+                        </p>
+                        <p>
+                            I enjoy strengthening my logical thinking through structured coding practice and documenting
+                            my work clearly on GitHub. My focus is on building a reliable technical foundation and
+                            maintaining a transparent portfolio of projects and solutions.
+                        </p>
+                    </div>
+
+                    <aside class="info-card" aria-label="Student Profile Details">
+                        <h3>Student Profile</h3>
+                        <ul class="info-list">
+                            <li><span>Name</span><strong>Sai Vittal Hospet</strong></li>
+                            <li><span>SRN</span><strong>R25EF235</strong></li>
+                            <li><span>Program</span><strong>B.Tech in CSE (Sec E)</strong></li>
+                            <li><span>Semester</span><strong>3rd Semester (2nd Year)</strong></li>
+                            <li><span>University</span><strong>REVA University, Bengaluru</strong></li>
+                            <li><span>Course</span><strong>Portfolio Building (B25CS0311)</strong></li>
+                        </ul>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>My <span>Projects</span></h2>
+                    <p>
+                        My learning journey through programming, version control,
+                        collaboration, and algorithmic problem-solving.
+                    </p>
                 </div>
 
-            </article>
+                <div class="projects-grid">
+                    <!-- PROJECT 1: HELLO WORLD -->
+                    <article class="project-card">
+                        <div class="project-icon" aria-hidden="true">💻</div>
+                        <div class="project-number">01 / ACTIVITY 1</div>
+                        <h3>Hello World &amp; VS Code Setup</h3>
+                        <p>
+                            Configured Visual Studio Code as my primary development environment, wrote and executed
+                            introductory programs, and cloned the classic Hello World repository locally to understand
+                            basic repository structure, syntax, and local workflows.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">VS Code</span>
+                            <span class="tag">C / Python</span>
+                            <span class="tag">Basics</span>
+                        </div>
+                        <div class="project-footer">
+                            <a href="https://github.com/saistar-v" target="_blank" rel="noopener noreferrer" class="project-link">
+                                View GitHub Profile <span>↗</span>
+                            </a>
+                        </div>
+                    </article>
 
+                    <!-- PROJECT 2: GIT & GITHUB -->
+                    <article class="project-card">
+                        <div class="project-icon" aria-hidden="true">🌿</div>
+                        <div class="project-number">02 / ACTIVITY 2</div>
+                        <h3>Git &amp; GitHub Workflow</h3>
+                        <p>
+                            Learned core version control concepts including repository initialization, staging files,
+                            committing snapshots, and pushing updates to remote repositories. Created and published my
+                            GitHub profile repository to maintain code online.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Git</span>
+                            <span class="tag">GitHub</span>
+                            <span class="tag">Version Control</span>
+                        </div>
+                        <div class="project-footer">
+                            <a href="https://github.com/saistar-v/-saistar-v" target="_blank" rel="noopener noreferrer" class="project-link">
+                                View Git Profile Repo <span>↗</span>
+                            </a>
+                        </div>
+                    </article>
 
-            <!-- PROJECT 2: PAIR PROGRAMMING -->
-            <article class="project-card reveal">
+                    <!-- PROJECT 3: PAIR PROGRAMMING -->
+                    <article class="project-card">
+                        <div class="project-icon" aria-hidden="true">🤝</div>
+                        <div class="project-number">03 / ACTIVITY 3</div>
+                        <h3>Pair Programming</h3>
+                        <p>
+                            Practiced collaborative software development using GitHub, GitLens, and Visual Studio Code
+                            Live Share. Explored real-time shared editing, commit history inspection, and coordinated
+                            problem-solving workflows with peers.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">GitHub</span>
+                            <span class="tag">GitLens</span>
+                            <span class="tag">Live Share</span>
+                        </div>
+                        <div class="project-footer">
+                            <span class="project-status">Collaborative Development Activity</span>
+                        </div>
+                    </article>
 
-                <div class="project-icon">🤝</div>
+                    <!-- PROJECT 4: LEETCODE -->
+                    <article class="project-card">
+                        <div class="project-icon" aria-hidden="true">⚡</div>
+                        <div class="project-number">04 / ACTIVITY 4</div>
+                        <h3>LeetCode Solutions</h3>
+                        <p>
+                            A Python-based problem-solving repository documenting solutions for LeetCode problems 1–9
+                            (including Two Sum, Valid Anagram, Maximum Subarray, and Move Zeroes) with markdown
+                            explanations, complexity analysis, and result screenshots.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">DSA</span>
+                            <span class="tag">Problem Solving</span>
+                        </div>
+                        <div class="project-footer">
+                            <a href="https://github.com/saistar-v/leetcode-solutions" target="_blank" rel="noopener noreferrer" class="project-link">
+                                View LeetCode Repository <span>↗</span>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-                <div class="project-number">02 / LEARNING ACTIVITY</div>
-
-                <h3>Pair Programming</h3>
-
-                <p>
-                    A collaborative coding activity focused on
-                    working together, sharing code, and understanding
-                    collaborative development workflows using
-                    GitHub, GitLens, and Visual Studio Code Live Share.
-                </p>
-
-                <div class="project-tags">
-                    <span class="tag">GitHub</span>
-                    <span class="tag">GitLens</span>
-                    <span class="tag">Live Share</span>
+        <!-- SKILLS -->
+        <section id="skills" class="section-alt">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Technical <span>Skills</span></h2>
+                    <p>Languages, tools, and concepts I actively practice and use.</p>
                 </div>
 
-                <div class="project-footer">
-                    <span class="project-status">
-                        Collaborative Development
-                    </span>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <h3>Programming Languages</h3>
+                        <div class="skill-chips">
+                            <span class="chip">C Programming</span>
+                            <span class="chip">Python</span>
+                            <span class="chip">HTML &amp; CSS</span>
+                            <span class="chip">JavaScript</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Tools &amp; Platforms</h3>
+                        <div class="skill-chips">
+                            <span class="chip">Git</span>
+                            <span class="chip">GitHub</span>
+                            <span class="chip">VS Code</span>
+                            <span class="chip">GitLens</span>
+                            <span class="chip">VS Code Live Share</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card">
+                        <h3>Core Concepts</h3>
+                        <div class="skill-chips">
+                            <span class="chip">Problem Solving</span>
+                            <span class="chip">Arrays &amp; Strings</span>
+                            <span class="chip">Basic Data Structures</span>
+                            <span class="chip">Time &amp; Space Complexity</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GOALS -->
+        <section id="goals">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Learning <span>Goals</span></h2>
+                    <p>Where I am focusing my growth during my B.Tech CSE journey.</p>
                 </div>
 
-            </article>
+                <div class="goals-card">
+                    <div class="goal-item">
+                        <div class="goal-badge">01</div>
+                        <div>
+                            <h3>Strengthen Programming &amp; DSA Fundamentals</h3>
+                            <p>
+                                Continue solving algorithmic problems consistently in Python and C while mastering core
+                                data structures such as arrays, strings, stacks, and linked lists.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="goal-item">
+                        <div class="goal-badge">02</div>
+                        <div>
+                            <h3>Build &amp; Document Practical Software Projects</h3>
+                            <p>
+                                Apply classroom concepts to clean, working repositories with clear READMEs, modular code,
+                                and consistent Git commit practices.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="goal-item">
+                        <div class="goal-badge">03</div>
+                        <div>
+                            <h3>Grow a Professional Technical Portfolio</h3>
+                            <p>
+                                Maintain an up-to-date, transparent portfolio showcasing real code, collaboration skills,
+                                and measurable progress throughout my undergraduate degree.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-
-            <!-- PROJECT 3: LEETCODE -->
-            <article class="project-card reveal">
-
-                <div class="project-icon">⚡</div>
-
-                <div class="project-number">03 / LEARNING ACTIVITY</div>
-
-                <h3>LeetCode Solutions</h3>
-
-                <p>
-                    A Python-based problem-solving repository
-                    containing solutions for LeetCode problems
-                    1–9. This activity focuses on strengthening
-                    programming fundamentals, logical thinking,
-                    and algorithmic problem-solving skills.
-                </p>
-
-                <div class="project-tags">
-                    <span class="tag">Python</span>
-                    <span class="tag">Algorithms</span>
-                    <span class="tag">Problem Solving</span>
-                    <span class="tag">GitHub</span>
+        <!-- CONTACT -->
+        <section id="contact" class="section-alt">
+            <div class="container">
+                <div class="section-heading">
+                    <h2>Get in <span>Touch</span></h2>
+                    <p>Connect with me on GitHub, LinkedIn, or via email.</p>
                 </div>
 
-                <div class="project-footer">
-                    <a
-                        href="https://github.com/saistar-v/leetcode-solutions"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="project-link">
-                        View GitHub Repository
-                        <span>↗</span>
+                <div class="contact-grid">
+                    <a href="https://github.com/saistar-v" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <span class="contact-label">GitHub</span>
+                        <strong>github.com/saistar-v</strong>
+                        <span class="contact-arrow">Explore Repositories ↗</span>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/sai-hospet-6a5244384" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <span class="contact-label">LinkedIn</span>
+                        <strong>Sai Vittal Hospet</strong>
+                        <span class="contact-arrow">Connect on LinkedIn ↗</span>
+                    </a>
+
+                    <a href="mailto:saihospet5@gmail.com" class="contact-card">
+                        <span class="contact-label">Email</span>
+                        <strong>saihospet5@gmail.com</strong>
+                        <span class="contact-arrow">Send an Email ↗</span>
                     </a>
                 </div>
+            </div>
+        </section>
+    </main>
 
-            </article>
-
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>Sai Vittal Hospet · SRN: R25EF235 · B.Tech CSE (3rd Sem), REVA University, Bengaluru</p>
+            <p class="footer-note">Built for Portfolio Building (B25CS0311) — Activity 12</p>
         </div>
-    </div>
-</section>
+    </footer>
+
+    <script>
+        const navToggle = document.getElementById('navToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        if (navToggle && navLinks) {
+            navToggle.addEventListener('click', () => {
+                const isOpen = navLinks.classList.toggle('open');
+                navToggle.setAttribute('aria-expanded', String(isOpen));
+            });
+
+            navLinks.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navLinks.classList.remove('open');
+                    navToggle.setAttribute('aria-expanded', 'false');
+                });
+            });
+        }
+    </script>
+</body>
+</html>
